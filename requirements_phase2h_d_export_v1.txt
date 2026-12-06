@@ -1,0 +1,5 @@
+# Optional networked PUBLIC benchmark-export libraries; installed versions are captured in provenance.
+# These are NOT used for the offline tests or unified design verification.
+evalplus
+datasets
+huggingface_hub
